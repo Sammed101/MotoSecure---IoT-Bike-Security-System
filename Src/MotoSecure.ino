@@ -1,6 +1,6 @@
-#define BLYNK_TEMPLATE_ID "TMPL3CsEvGTsF"
-#define BLYNK_TEMPLATE_NAME "Smart Ebike"
-#define BLYNK_AUTH_TOKEN "U7ksJBat2bFxT2Cu0lYM_NRTLXuR0Sph"
+#define BLYNK_TEMPLATE_ID "YOUR_TEMPLATE_ID"   //Replace this 
+#define BLYNK_TEMPLATE_NAME "MOTO SECURE"  
+#define BLYNK_AUTH_TOKEN "YOUR_AUTH_TOKEN"    //Replace this    --Keep these three lines first or cry later.
 
 #include <Adafruit_Fingerprint.h>
 #include <Wire.h>
@@ -17,8 +17,8 @@
 
 // **Blynk Credentials**
 char auth[] = BLYNK_AUTH_TOKEN;
-char ssid[] = "Chitti_5G";
-char pass[] = "Oscar123";
+char ssid[] = "SSID";           //Replace this     
+char pass[] = "Password";       //Replace this
 
 HardwareSerial mySerial(2);
 Adafruit_Fingerprint finger = Adafruit_Fingerprint(&mySerial);
